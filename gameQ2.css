@@ -1,0 +1,69 @@
+body {
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+    background-color: #6b7280;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: Arial, sans-serif;
+}
+
+.container {
+    display: flex;
+    gap: 30px;
+    padding: 40px;
+    max-width: 1200px;
+    align-items: center;
+}
+
+.question-box {
+    background-color: black;
+    border-radius: 30px;
+    padding: 60px 70px;
+    flex: 1;
+    min-height: 400px;
+    display: flex;
+    flex-direction: column;
+}
+
+.question-number {
+    color: #6b9eff;
+    font-family: Arial, sans-serif;
+    font-size: 50px;
+    margin: 0 0 20px 0;
+}
+
+.question-text {
+    color: white;
+    font-family: 'Impact', 'Arial Black', sans-serif;
+    font-size: 60px;
+    font-weight: 900;
+    margin: 0;
+    line-height: 1.1;
+    letter-spacing: 1px;
+}
+
+.answers {
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+}
+
+.answer-button {
+    background-color: black;
+    color: white;
+    border: 4px solid #6b9eff;
+    border-radius: 50px;
+    padding: 25px 40px;
+    font-family: 'Impact', 'Arial Black', sans-serif;
+    font-size: 28px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+    text-align: left;
+    min-width: 300px;
+}
+
+.answer-button:hover {
+    background-color: #1f2937;
+}

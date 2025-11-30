@@ -1,0 +1,76 @@
+body {
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+    background-color: #4b4b4b;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: Arial, sans-serif;
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 50px;
+    padding: 40px;
+}
+
+.title-box {
+    background-color: black;
+    border-radius: 30px;
+    padding: 100px;
+    max-width: 700px;
+}
+
+.main-title {
+    color: white;
+    font-family: 'Arial Black', Arial, sans-serif;
+    font-size: 100px;
+    font-weight: 900;
+    font-style: italic;
+    margin: 0 0 20px 0;
+    line-height: 0.9;
+    letter-spacing: -2px;
+}
+
+.subtitle {
+    color: #3b82f6;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 60px;
+    font-style: italic;
+    margin: 0;
+    line-height: 1;
+}
+
+.buttons {
+    display: flex;
+    gap: 40px;
+}
+
+.quiz-button {
+    background-color: black;
+    color: white;
+    border: 4px solid #3b82f6;
+    border-radius: 10px;
+    padding: 30px 60px;
+    font-family: 'Brush Script MT', cursive;
+    font-size: 48px;
+    cursor: pointer;
+}
+
+.return-button {
+    background-color: black;
+    color: white;
+    border: 4px solid #3b82f6;
+    border-radius: 100px;
+    padding: 30px 60px;
+    font-family: 'Brush Script MT', cursive;
+    font-size: 48px;
+    cursor: pointer;
+}
+
+.quiz-button:hover, .return-button:hover {
+    background-color: #1f2937;
+}

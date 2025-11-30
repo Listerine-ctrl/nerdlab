@@ -1,0 +1,169 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+}
+
+/* Overlay that takes over screen with semi-transparent background */
+.overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.7);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 1000;
+}
+
+/* Main account center container */
+.account-container {
+    display: flex;
+    gap: 20px;
+    max-width: 1200px;
+    width: 90%;
+    max-height: 90vh;
+}
+
+/* Left Panel - Started Reading */
+.left-panel {
+    background-color: black;
+    border-radius: 30px;
+    padding: 40px;
+    flex: 2;
+    border: 3px solid #333;
+}
+
+.section-title {
+    color: #6b9eff;
+    font-size: 48px;
+    font-weight: bold;
+    margin: 0 0 30px 0;
+}
+
+.books-grid {
+    display: flex;
+    gap: 30px;
+}
+
+.book-item {
+    flex: 1;
+    text-align: center;
+}
+
+.book-cover {
+    width: 100%;
+    height: 280px;
+    background: linear-gradient(to bottom, #b3d9ff 0%, #b3d9ff 60%, #7cb342 60%, #7cb342 100%);
+    border-radius: 10px;
+    margin-bottom: 15px;
+    position: relative;
+}
+
+
+.book-title {
+    color: white;
+    font-size: 32px;
+    margin: 0;
+}
+
+/* Right Panel - Profile */
+.right-panel {
+    background-color: black;
+    border-radius: 30px;
+    padding: 40px;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border: 3px solid #333;
+}
+
+.profile-picture {
+    width: 180px;
+    height: 180px;
+    border-radius: 50%;
+    background: linear-gradient(to bottom, #b3d9ff 0%, #b3d9ff 60%, #7cb342 60%, #7cb342 100%);
+    margin-bottom: 15px;
+    position: relative;
+}
+
+.profile-name {
+    color: white;
+    font-size: 36px;
+    margin: 0 0 30px 0;
+}
+
+.grade-box {
+    background-color: #6b9eff;
+    border-radius: 20px;
+    padding: 30px 50px;
+    text-align: center;
+    margin-bottom: 30px;
+    width: 80%;
+}
+
+.grade-label {
+    color: white;
+    font-size: 28px;
+    margin: 0 0 10px 0;
+}
+
+.grade-letter {
+    color: white;
+    font-size: 80px;
+    font-weight: bold;
+    margin: 0;
+    line-height: 1;
+}
+
+.logout-button {
+    background-color: transparent;
+    color: white;
+    border: none;
+    font-size: 36px;
+    cursor: pointer;
+    padding: 10px;
+    transition: color 0.3s;
+}
+
+.logout-button:hover {
+    color: #6b9eff;
+}
+
+/* Avatar selection popup */
+.avatar-popup {
+    position: absolute;
+    top: 220px; /* adjust based on profile picture */
+    background-color: black;
+    border: 3px solid #333;
+    border-radius: 20px;
+    padding: 20px;
+    display: none; /* hidden initially */
+    z-index: 1001;
+}
+
+.avatars {
+    display: flex;
+    gap: 15px;
+    margin-top: 10px;
+}
+
+.avatar {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    background-color: #6b9eff;
+    cursor: pointer;
+    border: 2px solid white;
+    background-size: cover;
+    background-position: center;
+}
+.avatar:hover {
+    transform: scale(1.1);
+    transition: 0.2s;
+    border-color: #6b9eff;
+}
+
